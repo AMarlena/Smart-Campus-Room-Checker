@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Smart Campus</h1>
+        <h2>Room Availability Checker</h2>
+
+        <label for="date">Select date:</label>
+        <input type="date" id="date">
+
+        <label for="time">Start time:</label>
+        <input type="time" id="time">
+
+        <label for="duration">Duration (minutes):</label>
+        <input type="number" id="duration" placeholder="60">
+
+        <label for="blocked">
+            <input type="checkbox" id="blocked">
+            Room is blocked
+        </label>
+
+        <button onclick="checkAvailability()">
+            Check Availability
+        </button>
+
+        <div id="result">
+            Select your time and check availability.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
