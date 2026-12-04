@@ -14,7 +14,7 @@ function validateInput({ date, time, duration }, now) {
     }
     if (!Number.isFinite(duration) || duration <= 0 || duration > 120) {
         return { reason: "BAD_DURATION",
-                 message: "Validation error: Duration must be 1-120 minutes." };
+                message: "Booking duration must be between 1 and 120 minutes. Please enter a value within this range." };
     }
     const start = new Date(`${date}T${time}:00`);
     if (start <= now) {
